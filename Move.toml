@@ -1,0 +1,15 @@
+[package]
+name = "ConvictionVoting"
+version = "1.0.0"
+authors = []
+
+[addresses]
+tasmiya_addr="0xd87475909c3a63043dc19ef35f4cba6cabbf77a88b9a866b91851c2b2cc36847"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
